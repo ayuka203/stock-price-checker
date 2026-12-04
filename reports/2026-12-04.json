@@ -3,25 +3,25 @@
   "report_date": "2026-12-04",
   "edition": "daily",
   "asof": {
-    "JP": "2026-12-03",
+    "JP": "2026-12-04",
     "US": "2026-12-03",
     "JP_stale": false,
     "US_stale": false
   },
-  "headline": "エネルギー関連は全面高（送配電・計測が最大、平均+7.4%）",
+  "headline": "次世代炉・発電関連が上昇（平均+1.3%）、送配電・計測は下落（平均-5.7%）",
   "themes": [
     {
       "name": "原子力・放射線規制",
       "layer": "watchlist",
-      "daily_pct": 0.01954,
-      "weekly_pct": 0.15101,
+      "daily_pct": 0.00792,
+      "weekly_pct": 0.1353,
       "n": 5
     },
     {
       "name": "送配電・系統運用",
       "layer": "watchlist",
-      "daily_pct": 0.0382,
-      "weekly_pct": 0.13078,
+      "daily_pct": -0.03688,
+      "weekly_pct": 0.05105,
       "n": 3
     },
     {
@@ -41,51 +41,68 @@
     {
       "name": "日本の電力・重工",
       "layer": "universe",
-      "daily_pct": 0.03111,
-      "weekly_pct": 0.13667,
+      "daily_pct": -0.01402,
+      "weekly_pct": 0.07863,
       "n": 5
     },
     {
       "name": "送配電・計測",
       "layer": "universe",
-      "daily_pct": 0.0739,
-      "weekly_pct": 0.30916,
+      "daily_pct": -0.05749,
+      "weekly_pct": 0.12541,
       "n": 4
     }
   ],
-  "movers": [],
+  "movers": [
+    {
+      "symbol": "9501.T",
+      "label": "東京電力HD",
+      "theme": "送配電・系統運用",
+      "close": 421.8,
+      "daily_pct": -0.0699,
+      "weekly_pct": -0.02789,
+      "z": -2.83,
+      "flags": [],
+      "keywords": [
+        "東京電力",
+        "東電",
+        "TEPCO",
+        "柏崎刈羽"
+      ]
+    }
+  ],
   "macro": [
     {
       "symbol": "CL=F",
       "label": "WTI原油",
-      "close": 84.28,
-      "daily_pct": -0.03115,
-      "weekly_pct": 0.01444,
-      "asof": "2026-12-03"
+      "close": 82.61,
+      "daily_pct": -0.02074,
+      "weekly_pct": -0.01444,
+      "asof": "2026-12-04"
     },
     {
       "symbol": "NG=F",
       "label": "米天然ガス（Henry Hub）",
-      "close": 3.695,
-      "daily_pct": 0.04026,
-      "weekly_pct": 0.05844,
-      "asof": "2026-12-03"
+      "close": 3.659,
+      "daily_pct": 0.0,
+      "weekly_pct": 0.06243,
+      "asof": "2026-12-04"
     },
     {
       "symbol": "JPY=X",
       "label": "ドル円",
-      "close": 160.864,
-      "daily_pct": 0.00096,
-      "weekly_pct": 0.01036,
-      "asof": "2026-12-03"
+      "close": 161.071,
+      "daily_pct": 0.00307,
+      "weekly_pct": 0.01124,
+      "asof": "2026-12-04"
     },
     {
       "symbol": "^N225",
       "label": "日経平均",
-      "close": 60632.7305,
-      "daily_pct": 0.00459,
-      "weekly_pct": 0.06352,
-      "asof": "2026-12-02"
+      "close": 59944.7305,
+      "daily_pct": -0.02703,
+      "weekly_pct": 0.02101,
+      "asof": "2026-12-04"
     },
     {
       "symbol": "^GSPC",
@@ -98,9 +115,9 @@
     {
       "symbol": "SRUUF",
       "label": "ウラン現物（Sprott信託）",
-      "close": 18.17,
-      "daily_pct": -0.00629,
-      "weekly_pct": 0.02592,
+      "close": 18.25,
+      "daily_pct": -0.00191,
+      "weekly_pct": 0.03043,
       "asof": "2026-12-03"
     }
   ],
@@ -110,12 +127,12 @@
       "label": "三菱重工",
       "theme": "原子力・放射線規制",
       "layer": "watchlist",
-      "close": 3109.0,
-      "daily_pct": 0.03495,
-      "weekly_pct": 0.18574,
-      "z": 1.25,
+      "close": 3037.0,
+      "daily_pct": -0.02316,
+      "weekly_pct": 0.10718,
+      "z": -0.82,
       "flags": [],
-      "asof": "2026-12-03",
+      "asof": "2026-12-04",
       "stale": false
     },
     {
@@ -175,12 +192,12 @@
       "label": "住友電工",
       "theme": "送配電・系統運用",
       "layer": "watchlist",
-      "close": 1592.5,
-      "daily_pct": 0.06202,
-      "weekly_pct": 0.24075,
-      "z": 1.49,
+      "close": 1543.5,
+      "daily_pct": -0.03077,
+      "weekly_pct": 0.12829,
+      "z": -0.73,
       "flags": [],
-      "asof": "2026-12-03",
+      "asof": "2026-12-04",
       "stale": false
     },
     {
@@ -188,12 +205,12 @@
       "label": "東京電力HD",
       "theme": "送配電・系統運用",
       "layer": "watchlist",
-      "close": 453.5,
-      "daily_pct": 0.02998,
-      "weekly_pct": 0.07414,
-      "z": 1.23,
+      "close": 421.8,
+      "daily_pct": -0.0699,
+      "weekly_pct": -0.02789,
+      "z": -2.83,
       "flags": [],
-      "asof": "2026-12-03",
+      "asof": "2026-12-04",
       "stale": false
     },
     {
@@ -201,12 +218,12 @@
       "label": "関西電力",
       "theme": "送配電・系統運用",
       "layer": "watchlist",
-      "close": 2761.5,
-      "daily_pct": 0.02259,
-      "weekly_pct": 0.07745,
-      "z": 1.06,
+      "close": 2734.0,
+      "daily_pct": -0.00996,
+      "weekly_pct": 0.05275,
+      "z": -0.46,
       "flags": [],
-      "asof": "2026-12-03",
+      "asof": "2026-12-04",
       "stale": false
     },
     {
@@ -357,12 +374,12 @@
       "label": "中部電力",
       "theme": "日本の電力・重工",
       "layer": "universe",
-      "close": 2575.5,
-      "daily_pct": 0.01598,
-      "weekly_pct": 0.08351,
-      "z": 0.75,
+      "close": 2537.5,
+      "daily_pct": -0.01475,
+      "weekly_pct": 0.03088,
+      "z": -0.7,
       "flags": [],
-      "asof": "2026-12-03",
+      "asof": "2026-12-04",
       "stale": false
     },
     {
@@ -370,12 +387,12 @@
       "label": "東京ガス",
       "theme": "日本の電力・重工",
       "layer": "universe",
-      "close": 7262.0,
-      "daily_pct": 0.01044,
-      "weekly_pct": 0.09433,
-      "z": 0.59,
+      "close": 7234.0,
+      "daily_pct": -0.00386,
+      "weekly_pct": 0.07649,
+      "z": -0.22,
       "flags": [],
-      "asof": "2026-12-03",
+      "asof": "2026-12-04",
       "stale": false
     },
     {
@@ -383,12 +400,12 @@
       "label": "日立製作所",
       "theme": "日本の電力・重工",
       "layer": "universe",
-      "close": 5768.0,
-      "daily_pct": 0.04022,
-      "weekly_pct": 0.15084,
-      "z": 1.56,
+      "close": 5682.0,
+      "daily_pct": -0.01491,
+      "weekly_pct": 0.09946,
+      "z": -0.58,
       "flags": [],
-      "asof": "2026-12-03",
+      "asof": "2026-12-04",
       "stale": false
     },
     {
@@ -396,12 +413,12 @@
       "label": "三菱電機",
       "theme": "日本の電力・重工",
       "layer": "universe",
-      "close": 5098.0,
-      "daily_pct": 0.04168,
-      "weekly_pct": 0.14382,
-      "z": 1.56,
+      "close": 5009.0,
+      "daily_pct": -0.01746,
+      "weekly_pct": 0.07076,
+      "z": -0.65,
       "flags": [],
-      "asof": "2026-12-03",
+      "asof": "2026-12-04",
       "stale": false
     },
     {
@@ -409,12 +426,12 @@
       "label": "川崎重工業",
       "theme": "日本の電力・重工",
       "layer": "universe",
-      "close": 1806.0,
-      "daily_pct": 0.04726,
-      "weekly_pct": 0.21086,
-      "z": 1.68,
+      "close": 1771.5,
+      "daily_pct": -0.0191,
+      "weekly_pct": 0.11555,
+      "z": -0.67,
       "flags": [],
-      "asof": "2026-12-03",
+      "asof": "2026-12-04",
       "stale": false
     },
     {
@@ -422,12 +439,12 @@
       "label": "古河電気工業",
       "theme": "送配電・計測",
       "layer": "universe",
-      "close": 2273.5,
-      "daily_pct": 0.07902,
-      "weekly_pct": 0.36999,
-      "z": 1.26,
+      "close": 2107.5,
+      "daily_pct": -0.07302,
+      "weekly_pct": 0.1567,
+      "z": -1.15,
       "flags": [],
-      "asof": "2026-12-03",
+      "asof": "2026-12-04",
       "stale": false
     },
     {
@@ -435,12 +452,12 @@
       "label": "明電舎",
       "theme": "送配電・計測",
       "layer": "universe",
-      "close": 8018.0,
-      "daily_pct": 0.06283,
-      "weekly_pct": 0.30778,
-      "z": 1.31,
+      "close": 7658.0,
+      "daily_pct": -0.0449,
+      "weekly_pct": 0.11292,
+      "z": -0.93,
       "flags": [],
-      "asof": "2026-12-03",
+      "asof": "2026-12-04",
       "stale": false
     },
     {
@@ -448,12 +465,12 @@
       "label": "ダイヘン",
       "theme": "送配電・計測",
       "layer": "universe",
-      "close": 2347.0,
-      "daily_pct": 0.07169,
-      "weekly_pct": 0.30825,
-      "z": 1.5,
+      "close": 2201.0,
+      "daily_pct": -0.06221,
+      "weekly_pct": 0.10993,
+      "z": -1.28,
       "flags": [],
-      "asof": "2026-12-03",
+      "asof": "2026-12-04",
       "stale": false
     },
     {
@@ -461,12 +478,12 @@
       "label": "フジクラ",
       "theme": "送配電・計測",
       "layer": "universe",
-      "close": 2597.5,
-      "daily_pct": 0.08207,
-      "weekly_pct": 0.2506,
-      "z": 1.64,
+      "close": 2468.0,
+      "daily_pct": -0.04986,
+      "weekly_pct": 0.12207,
+      "z": -0.97,
       "flags": [],
-      "asof": "2026-12-03",
+      "asof": "2026-12-04",
       "stale": false
     }
   ],
