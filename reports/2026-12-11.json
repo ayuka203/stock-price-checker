@@ -1,0 +1,515 @@
+{
+  "schema_version": 1,
+  "report_date": "2026-12-11",
+  "edition": "daily",
+  "asof": {
+    "JP": "2026-12-11",
+    "US": "2026-12-10",
+    "JP_stale": false,
+    "US_stale": false
+  },
+  "headline": "エネルギー関連は全面安（原子力燃料・関連素材が最大、平均-7.2%）",
+  "themes": [
+    {
+      "name": "原子力・放射線規制",
+      "layer": "watchlist",
+      "daily_pct": -0.06012,
+      "weekly_pct": -0.14996,
+      "n": 5
+    },
+    {
+      "name": "送配電・系統運用",
+      "layer": "watchlist",
+      "daily_pct": -0.02364,
+      "weekly_pct": -0.04838,
+      "n": 3
+    },
+    {
+      "name": "原子力燃料・関連素材",
+      "layer": "universe",
+      "daily_pct": -0.07169,
+      "weekly_pct": -0.1127,
+      "n": 6
+    },
+    {
+      "name": "次世代炉・発電関連",
+      "layer": "universe",
+      "daily_pct": -0.0572,
+      "weekly_pct": -0.14121,
+      "n": 5
+    },
+    {
+      "name": "日本の電力・重工",
+      "layer": "universe",
+      "daily_pct": -0.02078,
+      "weekly_pct": -0.0315,
+      "n": 5
+    },
+    {
+      "name": "送配電・計測",
+      "layer": "universe",
+      "daily_pct": -0.05113,
+      "weekly_pct": -0.05192,
+      "n": 4
+    }
+  ],
+  "movers": [
+    {
+      "symbol": "UEC",
+      "label": "Uranium Energy Corp",
+      "theme": "原子力燃料・関連素材",
+      "close": 5.05,
+      "daily_pct": -0.15833,
+      "weekly_pct": -0.21584,
+      "z": -3.56,
+      "flags": [
+        "52w_low"
+      ],
+      "keywords": [
+        "Uranium Energy"
+      ]
+    },
+    {
+      "symbol": "BWXT",
+      "label": "BWX Technologies",
+      "theme": "原子力燃料・関連素材",
+      "close": 126.24,
+      "daily_pct": -0.06579,
+      "weekly_pct": -0.04342,
+      "z": -2.14,
+      "flags": [],
+      "keywords": [
+        "BWX"
+      ]
+    }
+  ],
+  "macro": [
+    {
+      "symbol": "CL=F",
+      "label": "WTI原油",
+      "close": 77.66,
+      "daily_pct": -0.05189,
+      "weekly_pct": -0.07942,
+      "asof": "2026-12-11"
+    },
+    {
+      "symbol": "NG=F",
+      "label": "米天然ガス（Henry Hub）",
+      "close": 4.064,
+      "daily_pct": 0.02265,
+      "weekly_pct": 0.15389,
+      "asof": "2026-12-11"
+    },
+    {
+      "symbol": "JPY=X",
+      "label": "ドル円",
+      "close": 161.24,
+      "daily_pct": 0.00091,
+      "weekly_pct": 0.0019,
+      "asof": "2026-12-11"
+    },
+    {
+      "symbol": "^N225",
+      "label": "日経平均",
+      "close": 57564.6094,
+      "daily_pct": -0.03761,
+      "weekly_pct": -0.03971,
+      "asof": "2026-12-11"
+    },
+    {
+      "symbol": "^GSPC",
+      "label": "S&P500",
+      "close": 7046.5698,
+      "daily_pct": -0.02914,
+      "weekly_pct": -0.04853,
+      "asof": "2026-12-10"
+    },
+    {
+      "symbol": "SRUUF",
+      "label": "ウラン現物（Sprott信託）",
+      "close": 17.535,
+      "daily_pct": -0.02039,
+      "weekly_pct": -0.03918,
+      "asof": "2026-12-10"
+    }
+  ],
+  "tickers": [
+    {
+      "symbol": "7011.T",
+      "label": "三菱重工",
+      "theme": "原子力・放射線規制",
+      "layer": "watchlist",
+      "close": 3017.0,
+      "daily_pct": -0.01758,
+      "weekly_pct": -0.00659,
+      "z": -0.64,
+      "flags": [],
+      "asof": "2026-12-11",
+      "stale": false
+    },
+    {
+      "symbol": "OKLO",
+      "label": "Oklo",
+      "theme": "原子力・放射線規制",
+      "layer": "watchlist",
+      "close": 18.4,
+      "daily_pct": -0.06599,
+      "weekly_pct": -0.19014,
+      "z": -1.11,
+      "flags": [
+        "52w_low"
+      ],
+      "asof": "2026-12-10",
+      "stale": false
+    },
+    {
+      "symbol": "LEU",
+      "label": "Centrus Energy",
+      "theme": "原子力・放射線規制",
+      "layer": "watchlist",
+      "close": 74.25,
+      "daily_pct": -0.07234,
+      "weekly_pct": -0.18371,
+      "z": -1.29,
+      "flags": [
+        "52w_low"
+      ],
+      "asof": "2026-12-10",
+      "stale": false
+    },
+    {
+      "symbol": "SMR",
+      "label": "NuScale Power",
+      "theme": "原子力・放射線規制",
+      "layer": "watchlist",
+      "close": 2.78,
+      "daily_pct": -0.09446,
+      "weekly_pct": -0.289,
+      "z": -1.7,
+      "flags": [],
+      "asof": "2026-12-10",
+      "stale": false
+    },
+    {
+      "symbol": "CCJ",
+      "label": "Cameco",
+      "theme": "原子力・放射線規制",
+      "layer": "watchlist",
+      "close": 62.6,
+      "daily_pct": -0.05022,
+      "weekly_pct": -0.08036,
+      "z": -1.64,
+      "flags": [],
+      "asof": "2026-12-10",
+      "stale": false
+    },
+    {
+      "symbol": "5802.T",
+      "label": "住友電工",
+      "theme": "送配電・系統運用",
+      "layer": "watchlist",
+      "close": 1423.0,
+      "daily_pct": -0.05102,
+      "weekly_pct": -0.07807,
+      "z": -1.22,
+      "flags": [],
+      "asof": "2026-12-11",
+      "stale": false
+    },
+    {
+      "symbol": "9501.T",
+      "label": "東京電力HD",
+      "theme": "送配電・系統運用",
+      "layer": "watchlist",
+      "close": 408.7,
+      "daily_pct": -0.00753,
+      "weekly_pct": -0.03106,
+      "z": -0.3,
+      "flags": [
+        "52w_low"
+      ],
+      "asof": "2026-12-11",
+      "stale": false
+    },
+    {
+      "symbol": "9503.T",
+      "label": "関西電力",
+      "theme": "送配電・系統運用",
+      "layer": "watchlist",
+      "close": 2635.5,
+      "daily_pct": -0.01237,
+      "weekly_pct": -0.03603,
+      "z": -0.61,
+      "flags": [],
+      "asof": "2026-12-11",
+      "stale": false
+    },
+    {
+      "symbol": "UEC",
+      "label": "Uranium Energy Corp",
+      "theme": "原子力燃料・関連素材",
+      "layer": "universe",
+      "close": 5.05,
+      "daily_pct": -0.15833,
+      "weekly_pct": -0.21584,
+      "z": -3.56,
+      "flags": [
+        "52w_low"
+      ],
+      "asof": "2026-12-10",
+      "stale": false
+    },
+    {
+      "symbol": "UUUU",
+      "label": "Energy Fuels",
+      "theme": "原子力燃料・関連素材",
+      "layer": "universe",
+      "close": 5.24,
+      "daily_pct": -0.07584,
+      "weekly_pct": -0.1748,
+      "z": -1.7,
+      "flags": [],
+      "asof": "2026-12-10",
+      "stale": false
+    },
+    {
+      "symbol": "DNN",
+      "label": "Denison Mines",
+      "theme": "原子力燃料・関連素材",
+      "layer": "universe",
+      "close": 1.86,
+      "daily_pct": -0.04615,
+      "weekly_pct": -0.09709,
+      "z": -1.15,
+      "flags": [],
+      "asof": "2026-12-10",
+      "stale": false
+    },
+    {
+      "symbol": "NXE",
+      "label": "NexGen Energy",
+      "theme": "原子力燃料・関連素材",
+      "layer": "universe",
+      "close": 7.23,
+      "daily_pct": -0.03083,
+      "weekly_pct": -0.0549,
+      "z": -0.96,
+      "flags": [],
+      "asof": "2026-12-10",
+      "stale": false
+    },
+    {
+      "symbol": "URA",
+      "label": "Global X Uranium ETF",
+      "theme": "原子力燃料・関連素材",
+      "layer": "universe",
+      "close": 28.47,
+      "daily_pct": -0.05321,
+      "weekly_pct": -0.09012,
+      "z": -1.81,
+      "flags": [],
+      "asof": "2026-12-10",
+      "stale": false
+    },
+    {
+      "symbol": "BWXT",
+      "label": "BWX Technologies",
+      "theme": "原子力燃料・関連素材",
+      "layer": "universe",
+      "close": 126.24,
+      "daily_pct": -0.06579,
+      "weekly_pct": -0.04342,
+      "z": -2.14,
+      "flags": [],
+      "asof": "2026-12-10",
+      "stale": false
+    },
+    {
+      "symbol": "CEG",
+      "label": "Constellation Energy",
+      "theme": "次世代炉・発電関連",
+      "layer": "universe",
+      "close": 233.16,
+      "daily_pct": -0.0378,
+      "weekly_pct": -0.11514,
+      "z": -1.03,
+      "flags": [
+        "52w_low"
+      ],
+      "asof": "2026-12-10",
+      "stale": false
+    },
+    {
+      "symbol": "VST",
+      "label": "Vistra",
+      "theme": "次世代炉・発電関連",
+      "layer": "universe",
+      "close": 131.62,
+      "daily_pct": -0.03955,
+      "weekly_pct": -0.0157,
+      "z": -0.95,
+      "flags": [],
+      "asof": "2026-12-10",
+      "stale": false
+    },
+    {
+      "symbol": "TLN",
+      "label": "Talen Energy",
+      "theme": "次世代炉・発電関連",
+      "layer": "universe",
+      "close": 357.98,
+      "daily_pct": -0.05436,
+      "weekly_pct": -0.10116,
+      "z": -1.37,
+      "flags": [],
+      "asof": "2026-12-10",
+      "stale": false
+    },
+    {
+      "symbol": "GEV",
+      "label": "GE Vernova",
+      "theme": "次世代炉・発電関連",
+      "layer": "universe",
+      "close": 691.76,
+      "daily_pct": -0.06707,
+      "weekly_pct": -0.17784,
+      "z": -1.71,
+      "flags": [],
+      "asof": "2026-12-10",
+      "stale": false
+    },
+    {
+      "symbol": "NNE",
+      "label": "Nano Nuclear Energy",
+      "theme": "次世代炉・発電関連",
+      "layer": "universe",
+      "close": 7.01,
+      "daily_pct": -0.08724,
+      "weekly_pct": -0.29618,
+      "z": -1.58,
+      "flags": [
+        "52w_low"
+      ],
+      "asof": "2026-12-10",
+      "stale": false
+    },
+    {
+      "symbol": "9502.T",
+      "label": "中部電力",
+      "theme": "日本の電力・重工",
+      "layer": "universe",
+      "close": 2455.5,
+      "daily_pct": -0.0178,
+      "weekly_pct": -0.03232,
+      "z": -0.89,
+      "flags": [],
+      "asof": "2026-12-11",
+      "stale": false
+    },
+    {
+      "symbol": "9531.T",
+      "label": "東京ガス",
+      "theme": "日本の電力・重工",
+      "layer": "universe",
+      "close": 7068.0,
+      "daily_pct": -0.00212,
+      "weekly_pct": -0.02295,
+      "z": -0.13,
+      "flags": [],
+      "asof": "2026-12-11",
+      "stale": false
+    },
+    {
+      "symbol": "6501.T",
+      "label": "日立製作所",
+      "theme": "日本の電力・重工",
+      "layer": "universe",
+      "close": 5306.0,
+      "daily_pct": -0.05131,
+      "weekly_pct": -0.06617,
+      "z": -2.0,
+      "flags": [],
+      "asof": "2026-12-11",
+      "stale": false
+    },
+    {
+      "symbol": "6503.T",
+      "label": "三菱電機",
+      "theme": "日本の電力・重工",
+      "layer": "universe",
+      "close": 4735.0,
+      "daily_pct": -0.02552,
+      "weekly_pct": -0.0547,
+      "z": -1.01,
+      "flags": [],
+      "asof": "2026-12-11",
+      "stale": false
+    },
+    {
+      "symbol": "7012.T",
+      "label": "川崎重工業",
+      "theme": "日本の電力・重工",
+      "layer": "universe",
+      "close": 1804.5,
+      "daily_pct": -0.00715,
+      "weekly_pct": 0.01863,
+      "z": -0.25,
+      "flags": [],
+      "asof": "2026-12-11",
+      "stale": false
+    },
+    {
+      "symbol": "5801.T",
+      "label": "古河電気工業",
+      "theme": "送配電・計測",
+      "layer": "universe",
+      "close": 1961.5,
+      "daily_pct": -0.07585,
+      "weekly_pct": -0.06928,
+      "z": -1.23,
+      "flags": [],
+      "asof": "2026-12-11",
+      "stale": false
+    },
+    {
+      "symbol": "6508.T",
+      "label": "明電舎",
+      "theme": "送配電・計測",
+      "layer": "universe",
+      "close": 7431.0,
+      "daily_pct": -0.04706,
+      "weekly_pct": -0.02964,
+      "z": -1.0,
+      "flags": [],
+      "asof": "2026-12-11",
+      "stale": false
+    },
+    {
+      "symbol": "6622.T",
+      "label": "ダイヘン",
+      "theme": "送配電・計測",
+      "layer": "universe",
+      "close": 2123.0,
+      "daily_pct": -0.0385,
+      "weekly_pct": -0.03544,
+      "z": -0.8,
+      "flags": [],
+      "asof": "2026-12-11",
+      "stale": false
+    },
+    {
+      "symbol": "5803.T",
+      "label": "フジクラ",
+      "theme": "送配電・計測",
+      "layer": "universe",
+      "close": 2287.0,
+      "daily_pct": -0.0431,
+      "weekly_pct": -0.07334,
+      "z": -0.86,
+      "flags": [],
+      "asof": "2026-12-11",
+      "stale": false
+    }
+  ],
+  "fetch_failures": []
+}
