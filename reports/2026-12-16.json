@@ -3,25 +3,25 @@
   "report_date": "2026-12-16",
   "edition": "daily",
   "asof": {
-    "JP": "2026-12-14",
+    "JP": "2026-12-16",
     "US": "2026-12-15",
-    "JP_stale": true,
+    "JP_stale": false,
     "US_stale": false
   },
-  "headline": "送配電・系統運用が上昇（平均+3.6%）、原子力・放射線規制は下落（平均-1.2%）",
+  "headline": "次世代炉・発電関連が上昇（平均+1.7%）、原子力・放射線規制は下落（平均-1.0%）",
   "themes": [
     {
       "name": "原子力・放射線規制",
       "layer": "watchlist",
-      "daily_pct": -0.01177,
-      "weekly_pct": -0.06475,
+      "daily_pct": -0.00966,
+      "weekly_pct": -0.0625,
       "n": 5
     },
     {
       "name": "送配電・系統運用",
       "layer": "watchlist",
-      "daily_pct": 0.0361,
-      "weekly_pct": 0.01575,
+      "daily_pct": 0.00599,
+      "weekly_pct": 0.0415,
       "n": 3
     },
     {
@@ -41,15 +41,15 @@
     {
       "name": "日本の電力・重工",
       "layer": "universe",
-      "daily_pct": 0.00696,
-      "weekly_pct": -0.01674,
+      "daily_pct": -0.00729,
+      "weekly_pct": -0.0176,
       "n": 5
     },
     {
       "name": "送配電・計測",
       "layer": "universe",
-      "daily_pct": 0.00803,
-      "weekly_pct": -0.01499,
+      "daily_pct": 0.01519,
+      "weekly_pct": -0.0128,
       "n": 4
     }
   ],
@@ -58,34 +58,34 @@
     {
       "symbol": "CL=F",
       "label": "WTI原油",
-      "close": 76.19,
-      "daily_pct": -0.01716,
-      "weekly_pct": -0.07413,
-      "asof": "2026-12-15"
+      "close": 76.3,
+      "daily_pct": 0.00289,
+      "weekly_pct": -0.06963,
+      "asof": "2026-12-16"
     },
     {
       "symbol": "NG=F",
       "label": "米天然ガス（Henry Hub）",
-      "close": 3.925,
-      "daily_pct": -0.00355,
-      "weekly_pct": 0.08816,
-      "asof": "2026-12-15"
+      "close": 3.941,
+      "daily_pct": 0.0231,
+      "weekly_pct": 0.08032,
+      "asof": "2026-12-16"
     },
     {
       "symbol": "JPY=X",
       "label": "ドル円",
-      "close": 161.941,
-      "daily_pct": 0.00329,
-      "weekly_pct": 0.01004,
-      "asof": "2026-12-15"
+      "close": 162.054,
+      "daily_pct": 0.00181,
+      "weekly_pct": 0.00821,
+      "asof": "2026-12-16"
     },
     {
       "symbol": "^N225",
       "label": "日経平均",
-      "close": 58683.5586,
-      "daily_pct": 0.01944,
-      "weekly_pct": -0.01576,
-      "asof": "2026-12-14"
+      "close": 58033.1094,
+      "daily_pct": -0.01108,
+      "weekly_pct": -0.03298,
+      "asof": "2026-12-16"
     },
     {
       "symbol": "^GSPC",
@@ -110,13 +110,13 @@
       "label": "三菱重工",
       "theme": "原子力・放射線規制",
       "layer": "watchlist",
-      "close": 3005.0,
-      "daily_pct": -0.00398,
-      "weekly_pct": -0.00497,
-      "z": -0.15,
+      "close": 3050.0,
+      "daily_pct": 0.0066,
+      "weekly_pct": 0.00627,
+      "z": 0.24,
       "flags": [],
-      "asof": "2026-12-14",
-      "stale": true
+      "asof": "2026-12-16",
+      "stale": false
     },
     {
       "symbol": "OKLO",
@@ -177,39 +177,39 @@
       "label": "住友電工",
       "theme": "送配電・系統運用",
       "layer": "watchlist",
-      "close": 1423.0,
-      "daily_pct": 0.0,
-      "weekly_pct": -0.02031,
-      "z": 0.0,
+      "close": 1440.0,
+      "daily_pct": 0.01408,
+      "weekly_pct": -0.01336,
+      "z": 0.34,
       "flags": [],
-      "asof": "2026-12-14",
-      "stale": true
+      "asof": "2026-12-16",
+      "stale": false
     },
     {
       "symbol": "9501.T",
       "label": "東京電力HD",
       "theme": "送配電・系統運用",
       "layer": "watchlist",
-      "close": 441.1,
-      "daily_pct": 0.07928,
-      "weekly_pct": 0.06238,
-      "z": 3.21,
+      "close": 470.0,
+      "daily_pct": 0.01997,
+      "weekly_pct": 0.12791,
+      "z": 0.72,
       "flags": [],
-      "asof": "2026-12-14",
-      "stale": true
+      "asof": "2026-12-16",
+      "stale": false
     },
     {
       "symbol": "9503.T",
       "label": "関西電力",
       "theme": "送配電・系統運用",
       "layer": "watchlist",
-      "close": 2712.0,
-      "daily_pct": 0.02903,
-      "weekly_pct": 0.00519,
-      "z": 1.43,
+      "close": 2691.0,
+      "daily_pct": -0.01609,
+      "weekly_pct": 0.00995,
+      "z": -0.78,
       "flags": [],
-      "asof": "2026-12-14",
-      "stale": true
+      "asof": "2026-12-16",
+      "stale": false
     },
     {
       "symbol": "UEC",
@@ -361,117 +361,117 @@
       "label": "中部電力",
       "theme": "日本の電力・重工",
       "layer": "universe",
-      "close": 2507.0,
-      "daily_pct": 0.02097,
-      "weekly_pct": -0.00713,
-      "z": 1.05,
+      "close": 2498.5,
+      "daily_pct": -0.01556,
+      "weekly_pct": -0.00557,
+      "z": -0.79,
       "flags": [],
-      "asof": "2026-12-14",
-      "stale": true
+      "asof": "2026-12-16",
+      "stale": false
     },
     {
       "symbol": "9531.T",
       "label": "東京ガス",
       "theme": "日本の電力・重工",
       "layer": "universe",
-      "close": 6995.0,
-      "daily_pct": -0.01033,
-      "weekly_pct": -0.0282,
-      "z": -0.61,
+      "close": 6870.0,
+      "daily_pct": -0.01759,
+      "weekly_pct": -0.03171,
+      "z": -1.04,
       "flags": [],
-      "asof": "2026-12-14",
-      "stale": true
+      "asof": "2026-12-16",
+      "stale": false
     },
     {
       "symbol": "6501.T",
       "label": "日立製作所",
       "theme": "日本の電力・重工",
       "layer": "universe",
-      "close": 5415.0,
-      "daily_pct": 0.02054,
-      "weekly_pct": -0.04244,
-      "z": 0.77,
+      "close": 5394.0,
+      "daily_pct": -0.0048,
+      "weekly_pct": -0.0302,
+      "z": -0.18,
       "flags": [],
-      "asof": "2026-12-14",
-      "stale": true
+      "asof": "2026-12-16",
+      "stale": false
     },
     {
       "symbol": "6503.T",
       "label": "三菱電機",
       "theme": "日本の電力・重工",
       "layer": "universe",
-      "close": 4785.0,
-      "daily_pct": 0.01056,
-      "weekly_pct": -0.03196,
-      "z": 0.41,
+      "close": 4853.0,
+      "daily_pct": -0.00103,
+      "weekly_pct": -0.0041,
+      "z": -0.04,
       "flags": [],
-      "asof": "2026-12-14",
-      "stale": true
+      "asof": "2026-12-16",
+      "stale": false
     },
     {
       "symbol": "7012.T",
       "label": "川崎重工業",
       "theme": "日本の電力・重工",
       "layer": "universe",
-      "close": 1792.0,
-      "daily_pct": -0.00693,
-      "weekly_pct": 0.02605,
-      "z": -0.25,
+      "close": 1771.0,
+      "daily_pct": 0.00255,
+      "weekly_pct": -0.01638,
+      "z": 0.09,
       "flags": [],
-      "asof": "2026-12-14",
-      "stale": true
+      "asof": "2026-12-16",
+      "stale": false
     },
     {
       "symbol": "5801.T",
       "label": "古河電気工業",
       "theme": "送配電・計測",
       "layer": "universe",
-      "close": 1979.5,
-      "daily_pct": 0.00918,
-      "weekly_pct": -0.01223,
-      "z": 0.15,
+      "close": 1975.0,
+      "daily_pct": 0.0,
+      "weekly_pct": -0.03447,
+      "z": 0.0,
       "flags": [],
-      "asof": "2026-12-14",
-      "stale": true
+      "asof": "2026-12-16",
+      "stale": false
     },
     {
       "symbol": "6508.T",
       "label": "明電舎",
       "theme": "送配電・計測",
       "layer": "universe",
-      "close": 7461.0,
-      "daily_pct": 0.00404,
-      "weekly_pct": -0.01401,
-      "z": 0.08,
+      "close": 7810.0,
+      "daily_pct": 0.02871,
+      "weekly_pct": 0.01799,
+      "z": 0.61,
       "flags": [],
-      "asof": "2026-12-14",
-      "stale": true
+      "asof": "2026-12-16",
+      "stale": false
     },
     {
       "symbol": "6622.T",
       "label": "ダイヘン",
       "theme": "送配電・計測",
       "layer": "universe",
-      "close": 2204.0,
-      "daily_pct": 0.03815,
-      "weekly_pct": 0.00916,
-      "z": 0.79,
+      "close": 2243.0,
+      "daily_pct": 0.02094,
+      "weekly_pct": 0.01264,
+      "z": 0.43,
       "flags": [],
-      "asof": "2026-12-14",
-      "stale": true
+      "asof": "2026-12-16",
+      "stale": false
     },
     {
       "symbol": "5803.T",
       "label": "フジクラ",
       "theme": "送配電・計測",
       "layer": "universe",
-      "close": 2243.0,
-      "daily_pct": -0.01924,
-      "weekly_pct": -0.04288,
-      "z": -0.38,
+      "close": 2273.0,
+      "daily_pct": 0.01112,
+      "weekly_pct": -0.04736,
+      "z": 0.22,
       "flags": [],
-      "asof": "2026-12-14",
-      "stale": true
+      "asof": "2026-12-16",
+      "stale": false
     }
   ],
   "fetch_failures": []
